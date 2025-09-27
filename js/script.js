@@ -6,240 +6,264 @@ let filteredRecipes = [];
 const recipeData = [
     {
         id: 1,
-        title: "Classic Margherita Pizza",
-        description: "A traditional Italian pizza with fresh tomatoes, mozzarella, and basil.",
-        image: "images/pizza-margherita.jpg",
+        title: "Doro Wat (Ethiopian Chicken Stew)",
+        description: "Ethiopia's most famous dish - a rich and spicy chicken stew with berbere spice blend, served with injera bread. This traditional dish is the centerpiece of Ethiopian cuisine and perfect for special occasions.",
+        image: "images/doro-wat.jpg",
         category: "dinner",
         difficulty: "medium",
-        cookTime: 30,
-        prepTime: 20,
-        servings: 4,
+        cookTime: 60,
+        prepTime: 30,
+        servings: 6,
+        recommendations: "Perfect for Ethiopian coffee ceremony gatherings and special celebrations. Serve with injera bread, hard-boiled eggs, and traditional Ethiopian sides. Great for introducing friends to Ethiopian cuisine.",
+        tips: "Marinate the chicken overnight for deeper flavor. Use authentic berbere spice blend for authentic taste. Cook slowly to develop rich flavors. Serve with plenty of injera for scooping.",
         ingredients: [
-            "500g pizza dough",
-            "400g canned tomatoes",
-            "250g fresh mozzarella",
-            "Fresh basil leaves",
-            "2 cloves garlic",
-            "Extra virgin olive oil",
-            "Salt and pepper"
+            "1 whole chicken, cut into pieces",
+            "3 large onions, finely chopped",
+            "4 cloves garlic, minced",
+            "2 inches fresh ginger, grated",
+            "1/4 cup berbere spice blend",
+            "1/4 cup niter kibbeh (spiced butter)",
+            "2 tbsp tomato paste",
+            "4 hard-boiled eggs",
+            "Salt to taste",
+            "Fresh injera bread"
         ],
         instructions: [
-            "Preheat oven to 250°C (482°F)",
-            "Roll out the pizza dough",
-            "Spread crushed tomatoes over the base",
-            "Add sliced mozzarella and garlic",
-            "Drizzle with olive oil",
-            "Bake for 10-12 minutes",
-            "Garnish with fresh basil"
+            "Marinate chicken with berbere and salt for 2 hours",
+            "Caramelize onions over low heat for 30 minutes",
+            "Add garlic, ginger, and tomato paste to onions",
+            "Add berbere spice and cook for 5 minutes",
+            "Add chicken and cook until tender",
+            "Add hard-boiled eggs and simmer 10 minutes",
+            "Serve hot with injera bread"
         ]
     },
     {
         id: 2,
-        title: "Fluffy Pancakes",
-        description: "Light and airy pancakes perfect for a weekend breakfast.",
-        image: "images/pancakes.jpg",
+        title: "Injera (Ethiopian Sourdough Flatbread)",
+        description: "The foundation of Ethiopian cuisine - a spongy, sourdough flatbread made from teff flour. Injera serves as both food and utensil in Ethiopian dining, used to scoop up stews and vegetables.",
+        image: "images/injera.jpg",
         category: "breakfast",
-        difficulty: "easy",
-        cookTime: 15,
-        prepTime: 10,
-        servings: 4,
+        difficulty: "medium",
+        cookTime: 20,
+        prepTime: 24,
+        servings: 8,
+        recommendations: "Essential for any Ethiopian meal. Perfect for breakfast with honey and butter, or as the base for lunch and dinner. Great for sharing with family and friends. Can be made ahead and stored for several days.",
+        tips: "Start the fermentation process 2-3 days before cooking. Use authentic teff flour for best results. The batter should be thin like crepe batter. Cook on one side only - no flipping needed. Keep warm in a clean cloth.",
         ingredients: [
-            "2 cups all-purpose flour",
-            "2 tbsp sugar",
-            "2 tsp baking powder",
+            "2 cups teff flour",
+            "1 cup all-purpose flour",
+            "3 cups water",
             "1/2 tsp salt",
-            "2 eggs",
-            "1 3/4 cups milk",
-            "1/4 cup melted butter"
+            "1/4 tsp active dry yeast",
+            "1 tbsp sugar"
         ],
         instructions: [
-            "Mix dry ingredients in a bowl",
-            "Whisk wet ingredients separately",
-            "Combine wet and dry ingredients",
-            "Heat griddle over medium heat",
-            "Pour 1/4 cup batter per pancake",
-            "Cook until bubbles form",
-            "Flip and cook until golden"
+            "Mix teff flour with 2 cups water and let ferment 2-3 days",
+            "Add remaining flour, water, salt, yeast, and sugar",
+            "Mix well and let rise for 2-3 hours",
+            "Heat a large non-stick pan over medium heat",
+            "Pour batter in circular motion to cover pan",
+            "Cook until bubbles form and edges lift",
+            "Remove and keep warm in clean cloth"
         ]
     },
     {
         id: 3,
-        title: "Chocolate Chip Cookies",
-        description: "Soft and chewy cookies loaded with chocolate chips.",
-        image: "images/chocolate-cookies.jpg",
-        category: "dessert",
+        title: "Tibs (Ethiopian Sautéed Meat)",
+        description: "A popular Ethiopian dish of sautéed meat with vegetables and spices. Tibs can be made with beef, lamb, or goat, and is often served sizzling hot with injera bread. Perfect for a hearty and flavorful meal.",
+        image: "images/tibs.jpg",
+        category: "dinner",
         difficulty: "easy",
-        cookTime: 12,
+        cookTime: 20,
         prepTime: 15,
-        servings: 24,
+        servings: 4,
+        recommendations: "Great for weeknight dinners or special occasions. Perfect with a cold Ethiopian beer or tej (honey wine). Serve with injera and traditional Ethiopian vegetables. Popular choice at Ethiopian restaurants.",
+        tips: "Cut meat into small, uniform pieces for even cooking. Use high heat for quick searing. Don't overcook the meat - it should be tender and juicy. Add vegetables at the end to keep them crisp.",
         ingredients: [
-            "2 1/4 cups all-purpose flour",
-            "1 tsp baking soda",
-            "1 tsp salt",
-            "1 cup butter, softened",
-            "3/4 cup granulated sugar",
-            "3/4 cup brown sugar",
-            "2 large eggs",
-            "2 tsp vanilla extract",
-            "2 cups chocolate chips"
+            "500g beef or lamb, cut into small pieces",
+            "2 onions, sliced",
+            "2 bell peppers, sliced",
+            "2 tomatoes, chopped",
+            "4 cloves garlic, minced",
+            "1 inch fresh ginger, grated",
+            "2 tbsp berbere spice",
+            "1/4 cup niter kibbeh",
+            "Salt and pepper to taste",
+            "Fresh rosemary"
         ],
         instructions: [
-            "Preheat oven to 375°F (190°C)",
-            "Mix flour, baking soda, and salt",
-            "Cream butter and sugars",
-            "Beat in eggs and vanilla",
-            "Gradually blend in flour mixture",
-            "Stir in chocolate chips",
-            "Drop rounded tablespoons onto ungreased sheets",
-            "Bake 9-11 minutes until golden"
+            "Heat niter kibbeh in a large pan over high heat",
+            "Add meat and cook until browned",
+            "Add onions and cook until softened",
+            "Add garlic, ginger, and berbere spice",
+            "Add bell peppers and tomatoes",
+            "Season with salt and pepper",
+            "Garnish with fresh rosemary and serve hot"
         ]
     },
     {
         id: 4,
-        title: "Grilled Salmon",
-        description: "Perfectly grilled salmon with herbs and lemon.",
-        image: "images/grilled-salmon.jpg",
-        category: "dinner",
-        difficulty: "medium",
-        cookTime: 15,
+        title: "Misir Wat (Ethiopian Red Lentil Stew)",
+        description: "A hearty and nutritious Ethiopian red lentil stew with berbere spices. This vegetarian dish is rich in protein and flavor, making it a perfect comfort food that's both healthy and satisfying.",
+        image: "images/misir-wat.jpg",
+        category: "lunch",
+        difficulty: "easy",
+        cookTime: 30,
         prepTime: 10,
-        servings: 4,
+        servings: 6,
+        recommendations: "Perfect for vegetarians and vegans. Great for meal prep and can be frozen. Serve with injera bread and fresh vegetables. Excellent source of plant-based protein. Popular during fasting periods.",
+        tips: "Rinse lentils well before cooking. Don't overcook - lentils should be tender but not mushy. Adjust berbere spice to your heat preference. Let it simmer slowly to develop rich flavors.",
         ingredients: [
-            "4 salmon fillets",
-            "2 tbsp olive oil",
-            "2 cloves garlic, minced",
-            "1 lemon, juiced",
-            "Fresh dill",
-            "Salt and pepper",
-            "Lemon wedges for serving"
+            "2 cups red lentils",
+            "1 large onion, chopped",
+            "4 cloves garlic, minced",
+            "2 inches fresh ginger, grated",
+            "3 tbsp berbere spice blend",
+            "1/4 cup niter kibbeh",
+            "2 tbsp tomato paste",
+            "4 cups vegetable broth",
+            "Salt to taste",
+            "Fresh cilantro for garnish"
         ],
         instructions: [
-            "Preheat grill to medium-high",
-            "Mix olive oil, garlic, and lemon juice",
-            "Season salmon with salt and pepper",
-            "Brush with oil mixture",
-            "Grill 4-5 minutes per side",
-            "Garnish with fresh dill",
-            "Serve with lemon wedges"
+            "Rinse lentils until water runs clear",
+            "Sauté onions in niter kibbeh until golden",
+            "Add garlic, ginger, and berbere spice",
+            "Add tomato paste and cook for 2 minutes",
+            "Add lentils and vegetable broth",
+            "Simmer for 25-30 minutes until tender",
+            "Garnish with fresh cilantro and serve"
         ]
     },
     {
         id: 5,
-        title: "Caesar Salad",
-        description: "Classic Caesar salad with homemade croutons and dressing.",
-        image: "images/caesar-salad.jpg",
+        title: "Gomen (Ethiopian Collard Greens)",
+        description: "Traditional Ethiopian collard greens cooked with onions, garlic, and spices. This healthy and flavorful side dish is a staple in Ethiopian cuisine and pairs perfectly with any main course.",
+        image: "images/gomen.jpg",
         category: "lunch",
         difficulty: "easy",
-        cookTime: 0,
-        prepTime: 20,
+        cookTime: 25,
+        prepTime: 15,
         servings: 4,
+        recommendations: "Perfect as a healthy side dish with any Ethiopian meal. Great for vegetarians and vegans. Pairs well with injera bread and other Ethiopian dishes. Can be made ahead and reheated. Excellent source of vitamins and minerals.",
+        tips: "Wash collard greens thoroughly to remove dirt. Remove tough stems before cooking. Don't overcook - greens should be tender but still have some texture. Add spices gradually to adjust heat level.",
         ingredients: [
-            "1 head romaine lettuce",
-            "1/2 cup parmesan cheese",
-            "1/4 cup croutons",
-            "2 cloves garlic",
-            "2 anchovy fillets",
-            "1 egg yolk",
-            "1/4 cup olive oil",
-            "1 lemon, juiced",
-            "Worcestershire sauce"
+            "2 bunches collard greens, chopped",
+            "1 large onion, sliced",
+            "4 cloves garlic, minced",
+            "2 inches fresh ginger, grated",
+            "2 tbsp niter kibbeh",
+            "1 tsp turmeric",
+            "1/2 tsp cardamom",
+            "Salt to taste",
+            "Fresh lemon juice"
         ],
         instructions: [
-            "Wash and chop romaine lettuce",
-            "Make croutons by toasting bread cubes",
-            "Prepare Caesar dressing",
-            "Toss lettuce with dressing",
-            "Add croutons and parmesan",
-            "Serve immediately"
+            "Wash and chop collard greens, removing tough stems",
+            "Heat niter kibbeh in a large pot",
+            "Sauté onions until golden brown",
+            "Add garlic, ginger, and spices",
+            "Add collard greens and stir well",
+            "Cover and cook for 15-20 minutes",
+            "Season with salt and lemon juice"
         ]
     },
     {
         id: 6,
-        title: "Beef Stir Fry",
-        description: "Quick and flavorful beef stir fry with vegetables.",
-        image: "images/beef-stir-fry.jpg",
+        title: "Kitfo (Ethiopian Raw Beef)",
+        description: "A traditional Ethiopian dish of minced raw beef seasoned with mitmita spice and niter kibbeh. This delicacy is often served with cottage cheese and spinach, representing the bold flavors of Ethiopian cuisine.",
+        image: "images/kitfo.jpg",
         category: "dinner",
-        difficulty: "medium",
-        cookTime: 15,
-        prepTime: 15,
+        difficulty: "hard",
+        cookTime: 0,
+        prepTime: 30,
         servings: 4,
+        recommendations: "For adventurous eaters and special occasions. Best served with fresh injera and traditional accompaniments. Popular during Ethiopian holidays and celebrations. Use only the freshest, highest quality beef.",
+        tips: "Use only the freshest, highest quality beef. Grind the meat just before serving. Keep everything very cold during preparation. Serve immediately after preparation for food safety.",
         ingredients: [
-            "500g beef sirloin, sliced",
-            "2 bell peppers, sliced",
-            "1 onion, sliced",
-            "2 cloves garlic, minced",
-            "1 inch ginger, grated",
-            "3 tbsp soy sauce",
-            "2 tbsp oyster sauce",
-            "1 tbsp sesame oil",
-            "2 tbsp vegetable oil"
+            "500g fresh, high-quality beef (sirloin or tenderloin)",
+            "1/4 cup niter kibbeh, melted",
+            "2 tbsp mitmita spice blend",
+            "1 tsp cardamom",
+            "1/2 tsp salt",
+            "Fresh injera bread",
+            "Ayib (Ethiopian cottage cheese)",
+            "Gomen (cooked spinach)"
         ],
         instructions: [
-            "Heat oil in wok or large pan",
-            "Stir fry beef until browned",
-            "Add garlic and ginger",
-            "Add vegetables and stir fry",
-            "Mix in sauces",
-            "Cook until vegetables are tender",
-            "Serve over rice"
+            "Chill beef in freezer for 30 minutes",
+            "Grind beef very finely using a meat grinder",
+            "Mix with melted niter kibbeh",
+            "Add mitmita, cardamom, and salt",
+            "Mix well and serve immediately",
+            "Serve with injera, ayib, and gomen",
+            "Enjoy with traditional Ethiopian coffee"
         ]
     },
     {
         id: 7,
-        title: "Fruit Smoothie Bowl",
-        description: "Healthy and colorful smoothie bowl topped with fresh fruits.",
-        image: "images/smoothie-bowl.jpg",
+        title: "Shiro (Ethiopian Chickpea Stew)",
+        description: "A creamy and flavorful Ethiopian chickpea stew made with ground chickpeas, berbere spices, and niter kibbeh. This vegetarian dish is rich, satisfying, and perfect for any meal of the day.",
+        image: "images/shiro.jpg",
         category: "breakfast",
         difficulty: "easy",
-        cookTime: 0,
+        cookTime: 20,
         prepTime: 10,
-        servings: 2,
+        servings: 4,
+        recommendations: "Perfect for breakfast, lunch, or dinner. Great for vegetarians and vegans. Excellent source of plant-based protein. Can be made ahead and reheated. Popular during Ethiopian fasting periods.",
+        tips: "Use fine chickpea flour for smooth texture. Whisk constantly to prevent lumps. Adjust berbere spice to your heat preference. Let it simmer slowly to develop rich flavors.",
         ingredients: [
-            "2 frozen bananas",
-            "1 cup frozen berries",
-            "1/2 cup almond milk",
-            "1 tbsp honey",
-            "Fresh fruits for topping",
-            "Granola",
-            "Chia seeds"
+            "1 cup chickpea flour",
+            "1 large onion, chopped",
+            "4 cloves garlic, minced",
+            "2 inches fresh ginger, grated",
+            "3 tbsp berbere spice blend",
+            "1/4 cup niter kibbeh",
+            "3 cups water or vegetable broth",
+            "Salt to taste",
+            "Fresh injera bread"
         ],
         instructions: [
-            "Blend frozen fruits with almond milk",
-            "Add honey for sweetness",
-            "Pour into bowls",
-            "Top with fresh fruits",
-            "Sprinkle with granola and chia seeds",
-            "Serve immediately"
+            "Sauté onions in niter kibbeh until golden",
+            "Add garlic, ginger, and berbere spice",
+            "Add chickpea flour and whisk well",
+            "Gradually add water while whisking",
+            "Simmer for 15-20 minutes until thick",
+            "Season with salt to taste",
+            "Serve hot with injera bread"
         ]
     },
     {
         id: 8,
-        title: "Chicken Tacos",
-        description: "Spicy chicken tacos with fresh toppings and homemade salsa.",
-        image: "images/chicken-tacos.jpg",
+        title: "Beyaynetu (Ethiopian Vegetarian Platter)",
+        description: "A traditional Ethiopian vegetarian platter featuring an assortment of vegetable dishes served on injera bread. This colorful and nutritious meal showcases the diversity of Ethiopian vegetarian cuisine.",
+        image: "images/beyaynetu.jpg",
         category: "lunch",
-        difficulty: "easy",
-        cookTime: 20,
-        prepTime: 15,
+        difficulty: "medium",
+        cookTime: 45,
+        prepTime: 30,
         servings: 6,
+        recommendations: "Perfect for vegetarians and during fasting periods. Great for sharing with family and friends. Showcases the variety of Ethiopian cuisine. Can be customized with your favorite vegetable dishes. Beautiful presentation for special occasions.",
+        tips: "Prepare all dishes ahead of time and keep warm. Arrange dishes in small portions on injera. Use fresh, seasonal vegetables. Balance flavors - some spicy, some mild. Serve with plenty of injera for scooping.",
         ingredients: [
-            "500g chicken breast, diced",
-            "1 packet taco seasoning",
-            "6 taco shells",
-            "1 cup lettuce, shredded",
-            "1 tomato, diced",
-            "1/2 cup cheddar cheese",
-            "Sour cream",
-            "Salsa"
+            "Large injera bread for serving",
+            "Misir wat (red lentil stew)",
+            "Gomen (collard greens)",
+            "Shiro (chickpea stew)",
+            "Atkilt (cabbage and carrots)",
+            "Fasolia (green beans)",
+            "Ayib (cottage cheese)",
+            "Fresh salad"
         ],
         instructions: [
-            "Season chicken with taco seasoning",
-            "Cook chicken until done",
-            "Warm taco shells",
-            "Fill shells with chicken",
-            "Add lettuce, tomato, and cheese",
-            "Top with sour cream and salsa",
-            "Serve immediately"
+            "Prepare all vegetable dishes separately",
+            "Lay large injera on serving platter",
+            "Arrange small portions of each dish",
+            "Add ayib and fresh salad",
+            "Serve with additional injera for scooping",
+            "Enjoy the variety of flavors and textures",
+            "Share with family and friends"
         ]
     }
 ];
@@ -366,11 +390,15 @@ function showRandomRecipe() {
             <div class="recipe-content">
                 <h3 class="recipe-title">${randomRecipe.title}</h3>
                 <p class="recipe-description">${randomRecipe.description}</p>
+                <div class="recipe-recommendation">
+                    <h4>💡 Why Try This Recipe:</h4>
+                    <p>${randomRecipe.recommendations}</p>
+                </div>
                 <div class="recipe-meta">
                     <span class="recipe-time">⏱️ ${randomRecipe.cookTime} min</span>
                     <span class="recipe-difficulty difficulty-${randomRecipe.difficulty}">${randomRecipe.difficulty}</span>
                 </div>
-                <button class="btn btn-primary" onclick="showRecipeModal(${randomRecipe.id})">View Recipe</button>
+                <button class="btn btn-primary" onclick="showRecipeModal(${randomRecipe.id})">View Full Recipe</button>
             </div>
         </div>
     `;
@@ -573,6 +601,16 @@ function showRecipeModal(recipeId) {
                 </div>
                 
                 <div class="recipe-sections">
+                    <div class="recommendations-section">
+                        <h3>Recommendations</h3>
+                        <p class="recommendations-text">${recipe.recommendations}</p>
+                    </div>
+                    
+                    <div class="tips-section">
+                        <h3>Chef's Tips</h3>
+                        <p class="tips-text">${recipe.tips}</p>
+                    </div>
+                    
                     <div class="ingredients-section">
                         <h3>Ingredients</h3>
                         <ul class="ingredients-list">
@@ -653,7 +691,7 @@ function setupGalleryFilters() {
             galleryItems.forEach(item => {
                 if (filter === 'all' || item.getAttribute('data-category') === filter) {
                     item.style.display = 'block';
-                } else {
+        } else {
                     item.style.display = 'none';
                 }
             });
@@ -855,10 +893,10 @@ function handleContactForm(e) {
     // Show loading state
     const submitBtn = e.target.querySelector('button[type="submit"]');
     const originalText = submitBtn.textContent;
-    
+
     submitBtn.textContent = 'Sending...';
     submitBtn.disabled = true;
-    
+
     // Simulate form submission
     setTimeout(() => {
         // Reset form
@@ -867,7 +905,7 @@ function handleContactForm(e) {
         // Show success message
         const successMessage = document.getElementById('success-message');
         successMessage.style.display = 'block';
-        
+
         // Reset button
         submitBtn.textContent = originalText;
         submitBtn.disabled = false;

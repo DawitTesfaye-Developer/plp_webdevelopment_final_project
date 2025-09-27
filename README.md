@@ -1,6 +1,6 @@
-# FlavorFusion - Recipe Website
+# Maaddii Food - Ethiopian Cuisine Website
 
-A modern, responsive multipage food recipe website built with HTML5, CSS3, and JavaScript. FlavorFusion provides an intuitive platform for discovering, browsing, and exploring delicious recipes with an elegant user interface and interactive features.
+A modern, responsive multipage Ethiopian food recipe website built with HTML5, CSS3, and JavaScript. Maaddii Food provides an intuitive platform for discovering, browsing, and exploring authentic Ethiopian recipes with an elegant user interface and interactive features that celebrate the rich culinary heritage of Ethiopia.
 
 ## 🌟 Features
 
